@@ -66,14 +66,14 @@ La hiérarchisation des modèles permet d'adapter l'effort numérique au besoin 
 
 <figure class="figure-wide technical-figure single-figure">
   <a href="{{ '/assets/images/cable-time.png' | relative_url }}"><img src="{{ '/assets/images/cable-time.png' | relative_url }}" alt="Comparaison des temps de calcul des modèles du câble"></a>
-  <figcaption>Temps de calcul mesurés pour un même balayage de dispersion : 0,797 s pour beam-spring SAFE, 2,41 s pour beam-spring WFEM et 902 s pour FE-WFEM-GBMS.</figcaption>
+  <figcaption>Temps de calcul totaux pour un même balayage de dispersion : 0,797 s (beam-spring SAFE), 2,411 s (beam-spring WFEM) et 940,334 s (FE-WFEM-GBMS).</figcaption>
 </figure>
 
 <div class="metric-strip">
   <div><b>≈ 40 000</b><span>DDL du modèle EF initial</span></div>
   <div><b>676</b><span>DDL après FE-WFEM-GBMS</span></div>
   <div><b>42</b><span>DDL du modèle beam-spring</span></div>
-  <div><b>0,6 s</b><span>beam-spring SAFE</span></div>
+  <div><b>0,797 s</b><span>beam-spring SAFE</span></div>
 </div>
 
 ## 5. Résultat
